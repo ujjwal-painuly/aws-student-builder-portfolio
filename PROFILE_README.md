@@ -6,7 +6,7 @@
 
 **700+ coding problems solved** · Building useful applications · Always learning
 
-[Portfolio](https://ujjwal-painuly.github.io/ayushpainuly1234-ui/) · [DSA Universe](https://ujjwal-painuly.github.io/ayushpainuly1234-ui/dsa-lab/) · [LeetCode](https://leetcode.com/u/code_with_ujjwal26/) · [LinkedIn](https://www.linkedin.com/in/code-with-ujjwal-83828a352/) · [YouTube](https://www.youtube.com/@Ujjwalpainuly09)
+[Portfolio](https://ujjwal-painuly.github.io/ujjwal-portfolio/) · [DSA Universe](https://ujjwal-painuly.github.io/ujjwal-portfolio/dsa-lab/) · [LeetCode](https://leetcode.com/u/code_with_ujjwal26/) · [LinkedIn](https://www.linkedin.com/in/code-with-ujjwal-83828a352/) · [YouTube](https://www.youtube.com/@Ujjwalpainuly09)
 
 </div>
 
@@ -36,8 +36,8 @@ I enjoy solving challenging problems and building practical software. My focus i
 
 | App | What you can explore | Link |
 |---|---|---|
-| Developer Portfolio | Projects, skills, roadmap and contact links | [Open portfolio](https://ujjwal-painuly.github.io/ayushpainuly1234-ui/) |
-| DSA Universe | 443-question roadmap, graph visualizer, Java code library and interactive 3D project architecture | [Launch app](https://ujjwal-painuly.github.io/ayushpainuly1234-ui/dsa-lab/) |
+| Developer Portfolio | Projects, skills, roadmap and contact links | [Open portfolio](https://ujjwal-painuly.github.io/ujjwal-portfolio/) |
+| DSA Universe | 443-question roadmap, graph visualizer, Java code library and interactive 3D project architecture | [Launch app](https://ujjwal-painuly.github.io/ujjwal-portfolio/dsa-lab/) |
 | CivicFix | Civic issue reporting and repair-planning application | [Open live app](https://civicfix-7q99.onrender.com/) |
 | OpenIssue API | Repository issue tracking and collaboration API | [Open API](https://openissue-backend-5zye.onrender.com/) · [Health](https://openissue-backend-5zye.onrender.com/api/v1/health) |
 
