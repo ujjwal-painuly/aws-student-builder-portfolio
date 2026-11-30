@@ -26,13 +26,12 @@ I enjoy solving challenging problems and building practical software. I have sol
 
 | Project | What it demonstrates | Repository |
 |---|---|---|
-| CivicFix | Dijkstra, 0/1 Knapsack DP, Held-Karp DP, Node.js, PostgreSQL and MongoDB | [Source](https://github.com/ujjwal-painuly/civicfix) |
+| CivicFix | Dijkstra, Knapsack DP, Held–Karp route planning, Node.js, PostgreSQL and MongoDB | [Source](https://github.com/ujjwal-painuly/civicfix) |
 | OpenIssue Backend | Authentication, repository membership, issue workflows, comments and MongoDB-backed REST APIs | [Source](https://github.com/ujjwal-painuly/openissue-backend) |
-| EchoTune | Browser music player plus TypeScript API for accounts and track catalogue; API deployment remains pending | [Source](https://github.com/ujjwal-painuly/ujjwal-music-player) |
-| OpenIssue Backend | REST APIs, authentication, permissions, MongoDB and validation | [Source](https://github.com/ujjwal-painuly/openissue-backend) |
+| EchoTune | Browser music player plus TypeScript API for accounts and a track catalogue; API deployment remains pending | [Source](https://github.com/ujjwal-painuly/ujjwal-music-player) |
+| Developer Portfolio & DSA Universe | Portfolio site with a 443-question roadmap, graph visualizer and Java code library | [Source](https://github.com/ujjwal-painuly/ujjwal-portfolio) |
 | Advanced Java DSA | Graphs, dynamic programming, trees and backtracking | [Source](https://github.com/ujjwal-painuly/advanced-java-dsa) |
-| LeetCode Solutions | Topic-organised coding practice | [Source](https://github.com/ujjwal-painuly/leetcode-solutions) |
-| Ujjwal Music Player | Browser-based music player prototype | [Source](https://github.com/ujjwal-painuly/ujjwal-music-player) |
+| LeetCode Solutions | 63 Java solution files organised by problem | [Source](https://github.com/ujjwal-painuly/leetcode-solutions) |
 | Java DSA Practice | Java fundamentals and problem-solving exercises | [Source](https://github.com/ujjwal-painuly/java-dsa-practice) |
 
 ## Problem solving
