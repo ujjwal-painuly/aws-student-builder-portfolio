@@ -10,7 +10,7 @@ Personal portfolio and project hub focused on software engineering, Java, data s
 | DSA Universe | Interactive roadmap with 443 questions, graph visualizer, Java code library and 3D project architecture | [Launch DSA Universe](https://ujjwal-painuly.github.io/ujjwal-portfolio/dsa-lab/) |
 | LeetCode Profile | Code With Ujjwal | [Open LeetCode](https://leetcode.com/u/code_with_ujjwal26/) |
 | CivicFix | Civic issue reporting and repair-planning web app | [Open live app](https://civicfix-7q99.onrender.com/) |
-| OpenIssue API | Repository issue tracking and collaboration API | [API homepage](https://openissue-backend-5zye.onrender.com/) · [Health check](https://openissue-backend-5zye.onrender.com/api/v1/health) |
+| OpenIssue API | Repository issue tracking and collaboration API | [Source](https://github.com/ujjwal-painuly/openissue-backend) · [API homepage](https://openissue-backend-5zye.onrender.com/) · [Health check](https://openissue-backend-5zye.onrender.com/api/v1/health) |
 
 ## About
 
@@ -27,6 +27,8 @@ I enjoy solving challenging problems and building practical software. I have sol
 | Project | What it demonstrates | Repository |
 |---|---|---|
 | CivicFix | Dijkstra, 0/1 Knapsack DP, Held-Karp DP, Node.js, PostgreSQL and MongoDB | [Source](https://github.com/ujjwal-painuly/civicfix) |
+| OpenIssue Backend | Authentication, repository membership, issue workflows, comments and MongoDB-backed REST APIs | [Source](https://github.com/ujjwal-painuly/openissue-backend) |
+| EchoTune | Browser music player plus TypeScript API for accounts and track catalogue; API deployment remains pending | [Source](https://github.com/ujjwal-painuly/ujjwal-music-player) |
 | OpenIssue Backend | REST APIs, authentication, permissions, MongoDB and validation | [Source](https://github.com/ujjwal-painuly/openissue-backend) |
 | Advanced Java DSA | Graphs, dynamic programming, trees and backtracking | [Source](https://github.com/ujjwal-painuly/advanced-java-dsa) |
 | LeetCode Solutions | Topic-organised coding practice | [Source](https://github.com/ujjwal-painuly/leetcode-solutions) |

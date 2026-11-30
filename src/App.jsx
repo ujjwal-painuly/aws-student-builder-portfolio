@@ -13,11 +13,20 @@ const projects = [
     demo: 'https://civicfix-7q99.onrender.com/',
   },
   {
+    name: 'OpenIssue',
+    category: 'Backend API',
+    description:
+      'A repository issue-tracking API with account authentication, repository membership, issue workflows, comments, filters and dashboard summaries.',
+    stack: 'Node.js · Express · MongoDB · Mongoose · Zod · JWT',
+    github: 'https://github.com/ujjwal-painuly/openissue-backend',
+    demo: 'https://openissue-backend-5zye.onrender.com/',
+  },
+  {
     name: 'Ujjwal Music Player',
     category: 'Web Development',
     description:
-      'A Spotify-inspired music player with playlist controls, audio playback and a responsive interface.',
-    stack: 'HTML · CSS · JavaScript',
+      'A responsive browser music player with playlist controls and audio playback, alongside a TypeScript API for accounts and a MongoDB-backed track catalogue. The API is not publicly deployed yet.',
+    stack: 'HTML · CSS · JavaScript · Node.js · Express · TypeScript · MongoDB',
     github: 'https://github.com/ujjwal-painuly/ujjwal-music-player',
     demo: 'https://ujjwal-painuly.github.io/ujjwal-music-player/',
   },
@@ -45,7 +54,7 @@ function App() {
   const [challenge, setChallenge] = useState(0)
   const [showAnswer, setShowAnswer] = useState(false)
 
-  const filters = ['All', 'Full Stack', 'Web Development', 'Problem Solving']
+  const filters = ['All', 'Full Stack', 'Backend API', 'Web Development', 'Problem Solving']
   const visibleProjects =
     activeFilter === 'All'
       ? projects
