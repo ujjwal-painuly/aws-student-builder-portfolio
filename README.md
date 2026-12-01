@@ -31,7 +31,7 @@ I enjoy solving challenging problems and building practical software. I have sol
 | EchoTune | Browser music player plus TypeScript API for accounts and a track catalogue; API deployment remains pending | [Source](https://github.com/ujjwal-painuly/ujjwal-music-player) |
 | Developer Portfolio & DSA Universe | Portfolio site with a 443-question roadmap, graph visualizer and Java code library | [Source](https://github.com/ujjwal-painuly/ujjwal-portfolio) |
 | Advanced Java DSA | Graphs, dynamic programming, trees and backtracking | [Source](https://github.com/ujjwal-painuly/advanced-java-dsa) |
-| LeetCode Solutions | 63 Java solution files organised by problem | [Source](https://github.com/ujjwal-painuly/leetcode-solutions) |
+| LeetCode Solutions | 64 Java solution files organised by problem | [Source](https://github.com/ujjwal-painuly/leetcode-solutions) |
 | Java DSA Practice | Java fundamentals and problem-solving exercises | [Source](https://github.com/ujjwal-painuly/java-dsa-practice) |
 
 ## Problem solving
