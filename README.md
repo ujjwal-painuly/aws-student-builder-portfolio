@@ -1,6 +1,6 @@
-# Ujjwal Painuly — Software Engineering Portfolio
+# AWS Student Builder Portfolio — React + Vite
 
-Personal portfolio and project hub focused on software engineering, Java, data structures and algorithms, backend development, and full-stack applications.
+A React + Vite portfolio implementation and AWS Student Builder project. The currently maintained public developer portfolio is [ujjwal-painuly.github.io/ujjwal-portfolio](https://ujjwal-painuly.github.io/ujjwal-portfolio/). A ready-to-copy GitHub profile README is maintained in [PROFILE_README.md](PROFILE_README.md).
 
 ## Live links
 
@@ -14,7 +14,7 @@ Personal portfolio and project hub focused on software engineering, Java, data s
 
 ## About
 
-I enjoy solving challenging problems and building practical software. I have solved **700+ coding problems** across LeetCode and independent practice. My current engineering focus includes Java, C, C++, JavaScript, Python, DSA, backend APIs, and full-stack development.
+I enjoy solving challenging problems and building practical software. I have solved **800+ coding problems** across LeetCode, Codeforces, GeeksforGeeks and independent coding practice. My current engineering focus includes Java, C, C++, JavaScript, Python, DSA, backend APIs, and full-stack development.
 
 ## Tech stack
 
@@ -31,12 +31,12 @@ I enjoy solving challenging problems and building practical software. I have sol
 | EchoTune | Browser music player plus TypeScript API for accounts and a track catalogue; API deployment remains pending | [Source](https://github.com/ujjwal-painuly/ujjwal-music-player) |
 | Developer Portfolio & DSA Universe | Portfolio site with a 443-question roadmap, graph visualizer and Java code library | [Source](https://github.com/ujjwal-painuly/ujjwal-portfolio) |
 | Advanced Java DSA | Graphs, dynamic programming, trees and backtracking | [Source](https://github.com/ujjwal-painuly/advanced-java-dsa) |
-| LeetCode Solutions | 74 Java solution files organised by problem | [Source](https://github.com/ujjwal-painuly/leetcode-solutions) |
+| LeetCode Solutions | Java solutions organised by problem; current repository stats are in [stats.json](https://github.com/ujjwal-painuly/leetcode-solutions/blob/main/stats.json) | [Source](https://github.com/ujjwal-painuly/leetcode-solutions) |
 | Java DSA Practice | Java fundamentals and problem-solving exercises | [Source](https://github.com/ujjwal-painuly/java-dsa-practice) |
 
 ## Problem solving
 
-**700+ coding problems solved** across arrays, strings, linked lists, trees, graphs, BFS, DFS, shortest paths, dynamic programming, backtracking, greedy algorithms, Union-Find, hashing and sorting.
+**800+ coding problems solved** across arrays, strings, linked lists, trees, graphs, BFS, DFS, shortest paths, dynamic programming, backtracking, greedy algorithms, Union-Find, hashing and sorting.
 
 - [LeetCode profile — code_with_ujjwal26](https://leetcode.com/u/code_with_ujjwal26/)
 - [LeetCode solutions repository](https://github.com/ujjwal-painuly/leetcode-solutions)
