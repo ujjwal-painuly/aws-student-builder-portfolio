@@ -1,76 +1,68 @@
 # Ujjwal Painuly
 
-### BCA 2026 Graduate · Software Developer · Java · DSA · Full-Stack Development
+### Java Backend Developer | Full-Stack Development | Data Structures & Algorithms
 
-[Portfolio](https://ujjwal-painuly.github.io/ujjwal-portfolio/) · [GitHub](https://github.com/ujjwal-painuly) · [LinkedIn](https://www.linkedin.com/in/code-with-ujjwal-83828a352/) · [LeetCode](https://leetcode.com/u/code_with_ujjwal26/) · [Codeforces](https://codeforces.com/profile/UjjwalPainuly) · [Email](mailto:ujjwal.painuly.dev@gmail.com)
+[Portfolio](https://ujjwal-painuly.github.io/ujjwal-portfolio/) · [LinkedIn](https://www.linkedin.com/in/code-with-ujjwal-83828a352/) · [LeetCode](https://leetcode.com/u/code_with_ujjwal26/) · [Codeforces](https://codeforces.com/profile/UjjwalPainuly) · [YouTube](https://www.youtube.com/@Ujjwalpainuly09) · [Email](mailto:ujjwal.painuly.dev@gmail.com)
 
 ---
 
 ## About
 
-I am a 2026 BCA graduate from Tula’s Institute, Dehradun, with a focus on Java, data structures and algorithms, backend development, and practical full-stack applications.
+I am a 2026 BCA graduate from Tula's Institute, Dehradun, focused on Java, backend engineering, data structures and algorithms, and building practical full-stack applications.
 
-- **Education:** BCA, 2023–2026 · **63.48% (First Division)**
-- **Problem solving:** 800+ problems across LeetCode, Codeforces, GeeksforGeeks and independent coding practice.
-- **Development focus:** Java, JavaScript, React.js, Node.js, Express.js, REST APIs and databases.
-- **Interests:** Backend engineering, reliable APIs, algorithms, database design and building useful software.
+- **Primary focus:** Java, backend development, REST APIs, database design, and problem-solving.
+- **Problem solving:** 700+ LeetCode problems solved.
+- **Codeforces:** Pupil — 1354 rating; best contest rank: 445 (Educational Round 197).
+- **Education:** Bachelor of Computer Applications (BCA), Tula's Institute, 2023–2026 — 63.48%.
+- **Career interests:** Software Engineer, Java Backend, and Full-Stack Developer roles.
 
 ## Technical Skills
 
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
-| Languages | Java, C, JavaScript |
+| Programming | Java, JavaScript, Python |
+| Backend | Node.js, Express.js, REST APIs, authentication and authorization |
 | Frontend | React.js, HTML5, CSS3 |
-| Backend | Node.js, Express.js, REST APIs, authentication |
 | Databases | PostgreSQL, MongoDB |
-| Tools | Git, GitHub, GitHub Actions, VS Code |
-| CS fundamentals | DSA, OOP, DBMS, Operating Systems, Computer Networks |
+| Core Computer Science | Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks |
+| Tools | Git, GitHub, GitHub Actions, VS Code, IntelliJ IDEA |
 
 ## Featured Projects
 
-### 1. CivicFix — Civic Issue Reporting & Repair Planner
+### CivicFix — Civic Issue Reporting & Repair Planner
 
-A full-stack portfolio project exploring how to prioritise civic repairs under limited budget and crew-hour constraints.
+A full-stack application for reporting infrastructure issues and planning repairs under budget and crew-hour constraints.
 
-- Report and manage infrastructure issues through application APIs.
-- Uses PostgreSQL for relational data and planning history, and MongoDB for flexible issue reports.
-- Demonstrates Dijkstra shortest paths, 0/1 Knapsack DP and Held–Karp bitmask DP for small route-planning instances.
-- Includes integration tests and GitHub Actions checks.
-- **Links:** [Live application](https://civicfix-7q99.onrender.com/) · [API health](https://civicfix-7q99.onrender.com/api/health) · [Source code](https://github.com/ujjwal-painuly/civicfix)
+- Uses Dijkstra's algorithm for shortest paths, 0/1 Knapsack dynamic programming for repair selection, and Held–Karp bitmask dynamic programming for small route-ordering instances.
+- PostgreSQL stores relational data and planning history; MongoDB stores flexible issue reports.
+- Includes automated tests and GitHub Actions checks.
+- **Links:** [Live application](https://civicfix-7q99.onrender.com/) · [Source code](https://github.com/ujjwal-painuly/civicfix)
 
-> CivicFix uses fictional seeded data. It is a portfolio project, not an official civic service or a validated public-safety system.
+### OpenIssue — Repository Issue Tracking API
 
-### 2. OpenIssue — Repository Issue Tracking API
+A Node.js backend API for repository collaboration and issue management.
 
-A backend API for repository issue tracking and collaboration.
+- Implements authentication, repository ownership and membership, issue lifecycle management, comments, labels, search, filtering, and pagination.
+- Uses Express.js, MongoDB/Mongoose, Zod validation, and JWT-based authentication.
+- **Links:** [API](https://openissue-backend-5zye.onrender.com/) · [Source code](https://github.com/ujjwal-painuly/openissue-backend)
 
-- Registration and login with password hashing and JWT access tokens.
-- Public/private repositories, ownership and member permissions.
-- Issue lifecycle, comments, labels, priorities, search, filtering and pagination.
-- **Links:** [API homepage](https://openissue-backend-5zye.onrender.com/) · [Health check](https://openissue-backend-5zye.onrender.com/api/v1/health) · [Source code](https://github.com/ujjwal-painuly/openissue-backend)
+### DSA Universe — Interactive DSA Workspace
 
-> This repository contains the backend API. A separate React frontend is not included in this repository.
+An interactive learning workspace with a 443-question roadmap, graph visualizer, and Java algorithm library.
 
-### 3. EchoTune — Responsive Web Music Player
+- **Links:** [Launch DSA Universe](https://ujjwal-painuly.github.io/ujjwal-portfolio/dsa-lab/) · [Source code](https://github.com/ujjwal-painuly/ujjwal-portfolio)
 
-A browser-based music player with playlist navigation, search, playback progress, seeking and next/previous controls.
+### EchoTune — Web Music Player
 
-- **Links:** [Live player](https://ujjwal-painuly.github.io/ujjwal-music-player/) · [Source code](https://github.com/ujjwal-painuly/ujjwal-music-player)
+A responsive browser-based music player with playlist navigation, search, playback progress, and seeking.
 
-> The TypeScript API foundation is in the repository, but it is not publicly deployed. The live demo currently showcases the static browser player.
+- **Links:** [Live demo](https://ujjwal-painuly.github.io/ujjwal-music-player/) · [Source code](https://github.com/ujjwal-painuly/ujjwal-music-player)
 
-### 4. DSA Universe
+## Problem Solving & Practice
 
-An interactive DSA workspace with a 443-question roadmap, graph visualizer and Java algorithm library.
-
-- **Links:** [Launch DSA Universe](https://ujjwal-painuly.github.io/ujjwal-portfolio/dsa-lab/) · [Portfolio source](https://github.com/ujjwal-painuly/ujjwal-portfolio)
-
-## Coding Profiles
-
-- [LeetCode — code_with_ujjwal26](https://leetcode.com/u/code_with_ujjwal26/)
-- [Codeforces — UjjwalPainuly](https://codeforces.com/profile/UjjwalPainuly)
-- [GeeksforGeeks — ayushpainum7c](https://www.geeksforgeeks.org/profile/ayushpainum7c)
-- [LeetCode solutions repository](https://github.com/ujjwal-painuly/leetcode-solutions)
+- [LeetCode profile](https://leetcode.com/u/code_with_ujjwal26/) — 700+ problems solved.
+- [Codeforces profile](https://codeforces.com/profile/UjjwalPainuly) — Pupil, 1354 rating.
+- [LeetCode Solutions](https://github.com/ujjwal-painuly/leetcode-solutions)
 - [Advanced Java DSA](https://github.com/ujjwal-painuly/advanced-java-dsa)
 - [Java DSA Practice](https://github.com/ujjwal-painuly/java-dsa-practice)
 
